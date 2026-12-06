@@ -149,7 +149,7 @@ The two Earth streams close at different speeds because they come home at differ
 Once the loop is running, only two burns in each cycle use carried propellant, the methalox turn at apoapsis and the carrier burn at Jupiter. Every impulse a PuffSat delivers lands on a plate.
 
 \section{The Loop Without The Sun}\label{sec:no_sun_loop}
-The same plates can fly a loop that never dives. The ship goes to Jupiter and comes straight home, and the departing ship's own PuffSats become the next cycle's streams. The parent flew this loop on real ephemerides, with the same push plate and bowl~\cite{katz2026aim}. It avoids every part of the cycle that happens near the Sun. It pays for that in growth, and \autoref{tab:no_sun_loop} sets out the trade.
+The same plates can fly a loop that never dives. The ship goes to Jupiter and comes straight home, and the departing ship's own PuffSats become the next cycle's streams. The parent flew this loop on real ephemerides, with the same push plate and bowl~\cite{katz2026aim}. It avoids every part of the cycle that happens near the Sun. It pays for that in growth. \autoref{tab:no_sun_loop} sets out the trade, and \autoref{fig:fleet_growth} shows what it costs over six cycles.
 
 The Sun is what buys the dive its return speed. Without it, the ship must leave Earth faster, at 11.9 to \SI{14.6}{\kilo\meter\per\second} of excess speed rather than \SI{10.24}{\kilo\meter\per\second}. The departure burn then runs longer, and the ship swings farther around Earth during it. The departure stream also meets the ship nearly head-on, so the impactors' own momentum points against the thrust. The returning sheets are slower, and a plate's exhaust speed grows with the speed of the stream that strikes it. The plates are the same \SI{70}{\tonne} assembly on both loops, since the push sets its mass and the push is the same. But the Jupiter-only ship leaves Earth a third to two thirds as heavy, so the assembly is 20 to 38\% of it against 12\% of the dive's. Its best departure is 0.5~g, which halves the burn time.
 
@@ -175,6 +175,13 @@ Both loops fly the same Earth hardware. The push plate and the departure bowl ar
     \caption{The Jupiter-only loop against the Sun dive, on the same plates and charges~\cite{katz2026aim}. Growth is per three Earth--Jupiter synodic periods, so loops that fly two-synodic windows compare on the same clock. The Jupiter-only loop mixes two- and three-synodic windows and flies its best departure, 0.5~g. The bowl struck nearly head-on is interpolated from simulated angles.}
     \label{tab:no_sun_loop}
 \end{table}
+
+\begin{figure}[!htpb]
+    \centering
+    \includegraphics[width=\linewidth]{fleet_growth.pdf}
+    \caption{Fleet mass from one seed, in multiples of the seed, for the four growth rates per three-synodic cycle of \SI{3.276}{\year}. The fleet multiplies once per cycle, when a wave comes home, so each curve is a staircase. Milestone 1 grows 1.08 times per cycle, the Jupiter-only chain 1.65, the Sun dive 3.24 at \SI{9.86}{R_\odot} and 4.84 at \SI{4}{R_\odot}. After six cycles (\SI{19.7}{\year}) these are about 1.6, 20, 1,200 and 13,000 times the seed~\cite{katz2026aim}.}
+    \label{fig:fleet_growth}
+\end{figure}
 
 This paper counts growth in kilograms. In dollars the gap is wider, because a startup's capital is expensive and the faster loop repays the costly seed launch sooner. That is why the Sun dive is the main scenario. The parent prices both loops~\cite{katz2026aim}.
 
