@@ -85,7 +85,7 @@ PuffSat Pulsed Propulsion is a kinetic analogue of Project Orion. It pushes a sh
 \begin{figure}[!htpb]
     \centering
     \includegraphics[width=\linewidth]{charge_pusher_loop.pdf}
-    \caption{The charge-pusher cycle at a \SI{9.86}{R_\odot} perihelion and a \SI{60}{\kilo\meter\per\second} return, seen from above the Sun, not to scale. Distances from the Sun are compressed, logarithmically inside \SI{1}{\astronomicalunit}. The arcs are schematic two-body conics on a circular coplanar model rather than the closure solution. The numbered badges are the cycle's six steps, listed in order at right, and steps 1 to 3 happen near Earth (inset). Colors follow the key. The gray dotted arc is the Jupiter-only return of \autoref{sec:no_sun_loop}, which makes no dive. The strip at the foot gives each step's time after the ship leaves Earth, and draws its two crowded ends again in days~\cite{katz2026aim}.}
+    \caption{The charge-pusher cycle at a \SI{9.86}{R_\odot} perihelion and a \SI{60}{\kilo\meter\per\second} return, seen from above the Sun, not to scale. Distances from the Sun are compressed, logarithmically inside \SI{1}{\astronomicalunit}. The arcs are schematic two-body conics on a circular coplanar model rather than the closure solution. The numbered badges are the cycle's six steps, listed in order at right, and steps 1 to 3 happen near Earth (inset). Colors follow the key. The gray dotted arc is the Jupiter-only return of the first two milestones, which makes no dive. The strip at the foot gives each step's time after the ship leaves Earth, and draws its two crowded ends again in days~\cite{katz2026aim}.}
     \label{fig:charge_pusher_loop}
 \end{figure}
 
@@ -100,9 +100,16 @@ PuffSat Pulsed Propulsion is a kinetic analogue of Project Orion. It pushes a sh
 
 \paragraph{How it differs from Orion.} Orion's pulse units could not simply be detonated against the pusher plate. Instead, radiation heated a shaped tungsten propellant mass, which expanded into a plasma jet that crossed a gap of tens of meters before striking the plate~\cite{balcomb1970nuclear,dyson2002project_orion}. A guided impactor needs no such radiation-to-jet converter, because it delivers its energy at the point of impact. The parent assumes that the resulting fireball stays opaque, trapping most of its energy long enough to pass it to the plate rather than radiating it away. Each pulse has a selectable mass, so the design can trade impulse per pulse against pulse rate and reduce peak loads on the plate's spring. Pellet-beam proposals also push a ship with a stream of projectiles, and most aim at interstellar speeds~\cite{singer1979interstellar,willis1994momentum,nordley2001interstellar,kare2001sailbeam,davoyan2023pelletbeam,nordley2015massbeam}. They throw their projectiles with a mass driver or with light, from a laser or the Sun, while PuffSats gain their speed from the gravity of Jupiter and the Sun and lift \SI{1500}{\tonne} launch units within the solar system.
 
-\paragraph{Why dive at the Sun.} The fleet could grow on Jupiter alone. Flown on the same plates with no dive, that loop grows 1.65 times per three Earth--Jupiter synodic periods (\SI{3.28}{\year}). Adding the dive raises the growth to 3.24 times (\autoref{sec:no_sun_loop}). The ship meets the graphite disks deep in the Sun's gravity well, where the Oberth effect turns their \SI{9.8}{\kilo\meter\per\second} into a much larger gain in return speed. Deeper dives grow faster. At \SI{4}{R_\odot} the fleet grows 4.84 times per cycle and doubles in \SI{1.44}{\year}. The baseline stops at \SI{9.86}{R_\odot} because Parker Solar Probe has flown that depth and kept working~\cite{nasa2024_parker_survives}.
+\paragraph{Why dive at the Sun.} The fleet could grow on Jupiter alone. Flown on the same plates with no dive, that loop grows 1.65 times per three Earth--Jupiter synodic periods (\SI{3.28}{\year}). Adding the dive raises the growth to 3.24 times (\autoref{fig:fleet_growth}). The ship meets the graphite disks deep in the Sun's gravity well, where the Oberth effect turns their \SI{9.8}{\kilo\meter\per\second} into a much larger gain in return speed. Deeper dives grow faster. At \SI{4}{R_\odot} the fleet grows 4.84 times per cycle and doubles in \SI{1.44}{\year}. The baseline stops at \SI{9.86}{R_\odot} because Parker Solar Probe has flown that depth and kept working~\cite{nasa2024_parker_survives}.
 
-\paragraph{Milestones.} The cycle need not fly whole the first time. One way to break it up has three milestones, and each adds one burn and tests one more piece of physics. The first flies the Jupiter-only loop of \autoref{sec:no_sun_loop} and leaves Earth on methalox in place of the departure bowl. It tests the push and the aim from Jupiter, and it only just grows, 1.08 times per \SI{3.28}{\year}~\cite{katz2026aim}. The second replaces the methalox with the departure bowl. It tests the bowl and gives the loop its 1.65 times growth. The third adds the Sun dive, where graphite disks strike a second bowl head-on at perihelion. It tests the Sun hardware and raises growth to 3.24 times.
+\paragraph{Milestones.} The cycle need not fly whole the first time. One way to break it up has three milestones, and each adds one burn and tests one more piece of physics. The first flies a Jupiter-only loop, which goes to Jupiter and comes straight home, and leaves Earth on methalox in place of the departure bowl. It tests the push and the aim from Jupiter, and it only just grows, 1.08 times per \SI{3.28}{\year}~\cite{katz2026aim}. The second replaces the methalox with the departure bowl. It tests the bowl and gives the loop its 1.65 times growth. The third adds the Sun dive, where graphite disks strike a second bowl head-on at perihelion. It tests the Sun hardware and raises growth to 3.24 times (\autoref{fig:fleet_growth}). The Jupiter-only streams are slower, so breaking the charges' bonds takes a larger share of their energy, 24 to 35\% at the push and 37 to 46\% in the bowl against 13\% and 30 to 32\% on the dive~\cite{katz2026aim}.
+
+\begin{figure}[!htpb]
+    \centering
+    \includegraphics[width=\linewidth]{fleet_growth.pdf}
+    \caption{Fleet mass from one seed, in multiples of the seed, for the four growth rates per three-synodic cycle of \SI{3.276}{\year}. The fleet multiplies once per cycle, when a wave comes home, so each curve is a staircase. Milestone 1 grows 1.08 times per cycle, the Jupiter-only chain 1.65, the Sun dive 3.24 at \SI{9.86}{R_\odot} and 4.84 at \SI{4}{R_\odot}. After six cycles (\SI{19.7}{\year}) these are about 1.6, 20, 1,200 and 13,000 times the seed~\cite{katz2026aim}.}
+    \label{fig:fleet_growth}
+\end{figure}
 
 The cycle's numbers come from simulated impacts and a preliminary model that charges every mass cost, counted in kilograms rather than dollars. Three questions need to be put to specialists. The first is whether each PuffSat can be aimed as precisely as the plates require. The second is whether a PuffSat's energy couples efficiently into a charge much heavier than itself. The third is whether the plates and the PuffSats survive the loads computed for them.
 
@@ -147,45 +154,6 @@ The two Earth streams close at different speeds because they come home at differ
 \paragraph{Where the electronics go.} Every impactor carries a steering package, the electronics, cameras, gyro, radio, valves, tank and battery that aim it~\cite{katz2026aim}. A Kapton sheet keeps its packages off the push plate. They hang on Kevlar strands outside the plate's rim, so when the sheet vaporizes on its charge they fly on past the plate. The last pulse's gas warms the strands to about \SI{270}{\celsius}, short of the \SI{425}{\celsius} where aramid decomposes. A Sun disk carries its hardware in an insulated pod on its \SI{1}{\kilogram} body, and that hardware strikes the charge with the disk. How the departure's compact impactors keep their packages clear of the bowl is not designed.
 
 Once the loop is running, only two burns in each cycle use carried propellant, the methalox turn at apoapsis and the carrier burn at Jupiter. Every impulse a PuffSat delivers lands on a plate.
-
-\section{The Loop Without The Sun}\label{sec:no_sun_loop}
-The same plates can fly a loop that never dives. The ship goes to Jupiter and comes straight home, and the departing ship's own PuffSats become the next cycle's streams. The parent flew this loop on real ephemerides, with the same push plate and bowl~\cite{katz2026aim}. It avoids every part of the cycle that happens near the Sun. It pays for that in growth. \autoref{tab:no_sun_loop} sets out the trade, and \autoref{fig:fleet_growth} shows what it costs over six cycles.
-
-The Sun is what buys the dive its return speed. Without it, the ship must leave Earth faster, at 11.9 to \SI{14.6}{\kilo\meter\per\second} of excess speed rather than \SI{10.24}{\kilo\meter\per\second}. The departure burn then runs longer, and the ship swings farther around Earth during it. The departure stream also meets the ship nearly head-on, so the impactors' own momentum points against the thrust. The returning sheets are slower, and a plate's exhaust speed grows with the speed of the stream that strikes it. The plates are the same \SI{70}{\tonne} assembly on both loops, since the push sets its mass and the push is the same. But the Jupiter-only ship leaves Earth a third to two thirds as heavy, so the assembly is 20 to 38\% of it against 12\% of the dive's. Its best departure is 0.5~g, which halves the burn time.
-
-Both loops fly the same Earth hardware. The push plate and the departure bowl are the same, and so is the approach to Earth, where co-flyers guide each stream through its coast and GNSS takes over for the last minutes. The slower streams get a few more minutes of GNSS each, 10 to 13 against 7 to 9. What the slower loop removes is the Sun wave. No disks or Sun bowl fly, and no PuffSat has to be aimed far from Earth.
-
-\begin{table}[!htpb]
-    \centering
-    \small
-    \begin{tabularx}{\linewidth}{lLL}
-        \toprule
-        & Jupiter only & Sun dive, \SI{9.86}{R_\odot} \\
-        \midrule
-        Growth per \SI{3.28}{\year} & 1.65 & 3.24 \\
-        Doubling time & \SI{4.56}{\year} & \SI{1.93}{\year} \\
-        Departure & 0.5~g, leaving at 11.9 to \SI{14.6}{\kilo\meter\per\second}, stream at 161 to \ang{180} & 0.25~g, leaving at \SI{10.24}{\kilo\meter\per\second}, stream at \ang{130} \\
-        Push stream at \SI{400}{\kilo\meter} & 54 to \SI{65}{\kilo\meter\per\second} & \SI{99}{\kilo\meter\per\second} \\
-        Aiming far from Earth & none & disk train at perihelion, estimated but not simulated \\
-        Sun hardware & none & disks, sunshade, Sun bowl and carrier, at a depth Parker has flown \\
-        Plate assembly & \SI{70}{\tonne}, 20 to 38\% of the departing ship & \SI{70}{\tonne}, 12\% of the departing ship \\
-        Charge bonds, share of the energy dissipated & push 24 to 35\%, bowl 37 to 46\% & push 13\%, bowl 30 to 32\% \\
-        \bottomrule
-    \end{tabularx}
-    \caption{The Jupiter-only loop against the Sun dive, on the same plates and charges~\cite{katz2026aim}. Growth is per three Earth--Jupiter synodic periods, so loops that fly two-synodic windows compare on the same clock. The Jupiter-only loop mixes two- and three-synodic windows and flies its best departure, 0.5~g. The bowl struck nearly head-on is interpolated from simulated angles.}
-    \label{tab:no_sun_loop}
-\end{table}
-
-\begin{figure}[!htpb]
-    \centering
-    \includegraphics[width=\linewidth]{fleet_growth.pdf}
-    \caption{Fleet mass from one seed, in multiples of the seed, for the four growth rates per three-synodic cycle of \SI{3.276}{\year}. The fleet multiplies once per cycle, when a wave comes home, so each curve is a staircase. Milestone 1 grows 1.08 times per cycle, the Jupiter-only chain 1.65, the Sun dive 3.24 at \SI{9.86}{R_\odot} and 4.84 at \SI{4}{R_\odot}. After six cycles (\SI{19.7}{\year}) these are about 1.6, 20, 1,200 and 13,000 times the seed~\cite{katz2026aim}.}
-    \label{fig:fleet_growth}
-\end{figure}
-
-This paper counts growth in kilograms. In dollars the gap is wider, because a startup's capital is expensive and the faster loop repays the costly seed launch sooner. That is why the Sun dive is the main scenario. The parent prices both loops~\cite{katz2026aim}.
-
-The charges' bonds take a larger share of this loop's slower collisions, so a better charge helps it more than the dive. It does not close the gap. If every bond in the bowl's charges were returned, the loop would grow 2.22 times per cycle, against 3.52 for the dive on the same terms. Water is the candidate charge, but its effect on growth has not been computed~\cite{katz2026aim}.
 
 \section{AI Use Disclosure}\label{sec:transparency}
 The underlying ideas, physical arguments, and proposed architecture in this paper and in \textit{Aim Is All You Need}~\cite{katz2026aim} are my own. The architecture began as hard-science-fiction worldbuilding, which I developed in dialogue with AI tools. I used Claude Code~\cite{claude_code}, Codex~\cite{codex}, Grok~\cite{grok}, Gemini~\cite{gemini}, and Microsoft Copilot~\cite{copilot} for formatting, coding, math and physics derivations and sanity checks, image creation, bibliography, and proofreading support. I know that's not enough, which is why I'm seeking advice and a sanity check on whether this is worth pursuing.
